@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchoolManagementApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5482b246e501a8efd8929c4e8ef3dc9566d3755d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchoolManagementApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchoolManagementApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

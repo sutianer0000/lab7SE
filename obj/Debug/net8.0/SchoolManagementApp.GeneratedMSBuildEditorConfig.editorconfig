@@ -19,149 +19,149 @@ build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v8.0
 build_property.RootNamespace = SchoolManagementApp
 build_property.RootNamespace = SchoolManagementApp
-build_property.ProjectDir = C:\Users\LunaX\source\repos\lab7\SchoolManagementApp\
+build_property.ProjectDir = C:\Users\LunaX\source\repos\lab7SEbackup\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\LunaX\source\repos\lab7\SchoolManagementApp
+build_property.MSBuildProjectDirectory = C:\Users\LunaX\source\repos\lab7SEbackup
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Courses/Create.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Courses/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Courses/Delete.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Courses/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Courses/Details.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Courses/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Courses/Edit.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Courses/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Courses/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Courses/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Departments/Create.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Departments/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Departments/Delete.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Departments/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Departments/Details.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Departments/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Departments/Edit.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Departments/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Departments/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Departments/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Enrollments/Create.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Enrollments/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW5yb2xsbWVudHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Enrollments/Delete.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Enrollments/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW5yb2xsbWVudHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Enrollments/Details.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Enrollments/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW5yb2xsbWVudHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Enrollments/Edit.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Enrollments/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW5yb2xsbWVudHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Enrollments/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Enrollments/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW5yb2xsbWVudHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Error.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Instructors/Create.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Instructors/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Instructors/Delete.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Instructors/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Instructors/Details.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Instructors/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Instructors/Edit.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Instructors/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Instructors/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Instructors/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5zdHJ1Y3RvcnNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Login/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Login/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW5cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Logout.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Logout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Privacy.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Students/Create.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Students/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Students/Delete.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Students/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Students/Details.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Students/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Students/Edit.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Students/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Students/Index.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Students/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/_ViewImports.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/_ViewStart.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/LunaX/source/repos/lab7/SchoolManagementApp/Pages/Shared/_Layout.cshtml]
+[C:/Users/LunaX/source/repos/lab7SEbackup/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-2j798b49ir

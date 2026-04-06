@@ -13,44 +13,58 @@
     <title>Index</title>
 </head>
 <body>
-<p>
-    <a asp-page="Create">Create New</a>
-</p>
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Enrollment[0].CourseID)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Enrollment[0].StudentID)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Enrollment[0].Grade)
-            </th>
-            <th></th>
-        </tr>
-    </thead>
-    <tbody>
-@foreach (var item in Model.Enrollment) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.CourseID)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.StudentID)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Grade)
-            </td>
-            <td>
-                <a asp-page="./Edit" asp-route-id="@item.EnrollmentID">Edit</a> |
-                <a asp-page="./Details" asp-route-id="@item.EnrollmentID">Details</a> |
-                <a asp-page="./Delete" asp-route-id="@item.EnrollmentID">Delete</a>
-            </td>
-        </tr>
-}
-    </tbody>
-</table>
+    <p>
+        <a asp-page="Create">Create New</a>
+    </p>
+
+    <!-- Post to the QuestPdf handler and send the 'mode' parameter the page model expects -->
+    <form method="post" asp-page-handler="QuestPdf" class="form-inline mb-3">
+        <div class="form-group">
+            <label asp-for="SelectedCourseId" class="mr-2">Course</label>
+            <select asp-for="SelectedCourseId" asp-items="Model.CoursesSelectList" class="form-control mr-2">
+                <option value="">-- Select course --</option>
+            </select>
+        </div>
+        <button type="submit" name="mode" value="" class="btn btn-primary mr-2">View PDF</button>
+        <button type="submit" name="mode" value="download" class="btn btn-secondary">Download PDF</button>
+    </form>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Enrollment[0].CourseID)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Enrollment[0].StudentID)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Enrollment[0].Grade)
+                </th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Enrollment)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CourseID)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.StudentID)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Grade)
+                    </td>
+                    <td>
+                        <a asp-page="./Edit" asp-route-id="@item.EnrollmentID">Edit</a> |
+                        <a asp-page="./Details" asp-route-id="@item.EnrollmentID">Details</a> |
+                        <a asp-page="./Delete" asp-route-id="@item.EnrollmentID">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
 </body>
 </html>

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\LunaX\\source\\repos\\lab7\\SchoolManagementApp\\SchoolManagementApp.csproj": {}
+    "C:\\Users\\LunaX\\source\\repos\\lab7SEbackup\\SchoolManagementApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\LunaX\\source\\repos\\lab7\\SchoolManagementApp\\SchoolManagementApp.csproj": {
+    "C:\\Users\\LunaX\\source\\repos\\lab7SEbackup\\SchoolManagementApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LunaX\\source\\repos\\lab7\\SchoolManagementApp\\SchoolManagementApp.csproj",
+        "projectUniqueName": "C:\\Users\\LunaX\\source\\repos\\lab7SEbackup\\SchoolManagementApp.csproj",
         "projectName": "SchoolManagementApp",
-        "projectPath": "C:\\Users\\LunaX\\source\\repos\\lab7\\SchoolManagementApp\\SchoolManagementApp.csproj",
+        "projectPath": "C:\\Users\\LunaX\\source\\repos\\lab7SEbackup\\SchoolManagementApp.csproj",
         "packagesPath": "C:\\Users\\LunaX\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LunaX\\source\\repos\\lab7\\SchoolManagementApp\\obj\\",
+        "outputPath": "C:\\Users\\LunaX\\source\\repos\\lab7SEbackup\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -65,9 +65,17 @@
               "target": "Package",
               "version": "[8.0.23, )"
             },
+            "Microsoft.ReportingServices.ReportViewerControl.WebForms": {
+              "target": "Package",
+              "version": "[150.1652.0, )"
+            },
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[8.0.23, )"
+            },
+            "QuestPDF": {
+              "target": "Package",
+              "version": "[2026.2.4, )"
             }
           },
           "imports": [
